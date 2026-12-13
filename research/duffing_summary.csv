@@ -1,0 +1,3 @@
+case,F1,F2,B,events,intervals,local,exact,groebner_verified,groebner_unresolved,build_s,atlas_s,groebner_samples_s
+Duffing_1/5,d - u**3 + 4*u/5 + w/5,u/5 - w**3 + 4*w/5,9,11,12,10,1,12,0,0.02476579500000753,0.1131635959999926,0.14341417800000045
+Duffing_1/3,d - u**3 + 2*u/3 + w/3,u/3 - w**3 + 2*w/3,9,7,8,6,1,8,0,0.020948766000003616,0.07424587799999927,0.08383396300001777

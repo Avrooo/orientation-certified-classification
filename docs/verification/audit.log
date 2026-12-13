@@ -1,0 +1,22 @@
+Output: ./runs/audit-20261213T183517230683Z
+> audit_saved.py jet_replay_events.csv verified_replays.csv
+R1 2 pass
+R2 4 pass
+R3 8 pass
+R4 12 pass
+R5 18 pass
+R6 26 pass
+P22 4 pass
+P23 7 pass
+P33 20 pass
+FHN 4 pass
+R7 32 pass
+> audit_new.py
+Passed 95
+> audit_v4.py
+48 transformed fold and 48 boundary identities
+[{'case': 'persistent_nilpotent', 'intervals': 2, 'events': 1, 'fallback': 1, 'match': True}, {'case': 'persistent_axis', 'intervals': 2, 'events': 1, 'fallback': 1, 'match': True}, {'case': 'simultaneous_fold', 'intervals': 2, 'events': 1, 'fallback': 1, 'match': True}, {'case': 'tangent_irrational', 'intervals': 3, 'events': 2, 'fallback': 2, 'match': True}, {'case': 'simultaneous_boundary', 'intervals': 2, 'events': 1, 'fallback': 1, 'match': True}, {'case': 'isolated_tangent', 'intervals': 2, 'events': 1, 'fallback': 1, 'match': True}]
+22 forced fallback event values matched archived certificates
+> duffing_audit.py
+verified 38 interval and event values
+Completed audit: ./runs/audit-20261213T183517230683Z

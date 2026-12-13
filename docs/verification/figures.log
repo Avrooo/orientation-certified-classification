@@ -1,0 +1,5 @@
+Output: ./runs/figures-20261213T183558105793Z
+> figures_v4.py
+['n', 'event_box', 'event_type', 'parameter_approx', 'log10_condition_estimate', 'bits', 'attempts']
+> figure_rabi.py
+Completed figures: ./runs/figures-20261213T183558105793Z

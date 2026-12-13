@@ -1,0 +1,7 @@
+case,intervals,events,fallback,match
+persistent_nilpotent,2,1,1,True
+persistent_axis,2,1,1,True
+simultaneous_fold,2,1,1,True
+tangent_irrational,3,2,2,True
+simultaneous_boundary,2,1,1,True
+isolated_tangent,2,1,1,True

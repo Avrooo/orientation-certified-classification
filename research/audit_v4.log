@@ -1,0 +1,3 @@
+48 transformed fold and 48 boundary identities
+[{'case': 'persistent_nilpotent', 'intervals': 2, 'events': 1, 'fallback': 1, 'match': True}, {'case': 'persistent_axis', 'intervals': 2, 'events': 1, 'fallback': 1, 'match': True}, {'case': 'simultaneous_fold', 'intervals': 2, 'events': 1, 'fallback': 1, 'match': True}, {'case': 'tangent_irrational', 'intervals': 3, 'events': 2, 'fallback': 2, 'match': True}, {'case': 'simultaneous_boundary', 'intervals': 2, 'events': 1, 'fallback': 1, 'match': True}, {'case': 'isolated_tangent', 'intervals': 2, 'events': 1, 'fallback': 1, 'match': True}]
+22 forced fallback event values matched archived certificates

@@ -1,0 +1,11 @@
+case,intervals_verified,boundary_verified,audit_method
+R1,3,0,independent exact resultant
+R2,5,0,independent exact resultant
+R3,9,0,independent exact resultant
+R4,13,0,independent exact resultant
+R5,19,0,independent exact resultant
+R6,27,0,independent exact resultant
+P22,5,0,independent exact resultant
+P23,8,0,independent exact resultant
+P33,21,0,independent exact resultant
+FHN,5,4,univariate Sturm + analytic folds and axis counts

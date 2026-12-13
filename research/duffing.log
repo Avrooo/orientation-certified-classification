@@ -1,0 +1,2 @@
+Duffing_1/5 {'case': 'Duffing_1/5', 'B': 9, 'events': 11, 'intervals': 12, 'local': 10, 'exact': 1, 'groebner_verified': 12, 'groebner_unresolved': 0, 'build_s': 0.02476579500000753, 'atlas_s': 0.1131635959999926, 'groebner_samples_s': 0.14341417800000045}
+Duffing_1/3 {'case': 'Duffing_1/3', 'B': 9, 'events': 7, 'intervals': 8, 'local': 6, 'exact': 1, 'groebner_verified': 8, 'groebner_unresolved': 0, 'build_s': 0.020948766000003616, 'atlas_s': 0.07424587799999927, 'groebner_samples_s': 0.08383396300001777}

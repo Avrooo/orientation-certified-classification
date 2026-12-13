@@ -1,0 +1,39 @@
+case,kind,parameter,real,admissible
+Duffing_1/5,interval,-3,1,0
+Duffing_1/5,interval,-1,3,0
+Duffing_1/5,interval,-1/4,5,2
+Duffing_1/5,interval,-3/16,7,2
+Duffing_1/5,interval,-1/8,7,1
+Duffing_1/5,interval,-1/16,9,1
+Duffing_1/5,interval,1/16,9,1
+Duffing_1/5,interval,1/8,7,1
+Duffing_1/5,interval,3/16,7,1
+Duffing_1/5,interval,1/4,5,1
+Duffing_1/5,interval,1,3,1
+Duffing_1/5,interval,3,1,1
+Duffing_1/5,event,"(-6790/4209, -6961/4315)",2,0
+Duffing_1/5,event,"(-4860/10427, -3877/8318)",4,1
+Duffing_1/5,event,"(-16027/64241, -241/966)",6,2
+Duffing_1/5,event,"(-2767/15468, -2706/15127)",7,1
+Duffing_1/5,event,"(-589/5289, -540/4849)",8,1
+Duffing_1/5,event,"(0, 0)",9,1
+Duffing_1/5,event,"(540/4849, 589/5289)",8,1
+Duffing_1/5,event,"(2706/15127, 2767/15468)",7,1
+Duffing_1/5,event,"(241/966, 16027/64241)",6,1
+Duffing_1/5,event,"(3877/8318, 4860/10427)",4,1
+Duffing_1/5,event,"(6961/4315, 6790/4209)",2,1
+Duffing_1/3,interval,-2,1,0
+Duffing_1/3,interval,-1/2,3,2
+Duffing_1/3,interval,-1/4,3,1
+Duffing_1/3,interval,-1/8,5,1
+Duffing_1/3,interval,1/8,5,1
+Duffing_1/3,interval,1/4,3,1
+Duffing_1/3,interval,1/2,3,1
+Duffing_1/3,interval,2,1,1
+Duffing_1/3,event,"(-1664/3229, -2891/5610)",2,1
+Duffing_1/3,event,"(-881/3237, -1013/3722)",3,1
+Duffing_1/3,event,"(-483/3683, -475/3622)",4,1
+Duffing_1/3,event,"(0, 0)",5,1
+Duffing_1/3,event,"(475/3622, 483/3683)",4,1
+Duffing_1/3,event,"(1013/3722, 881/3237)",3,1
+Duffing_1/3,event,"(2891/5610, 1664/3229)",2,1

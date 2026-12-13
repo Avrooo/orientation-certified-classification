@@ -1,0 +1,14 @@
+Output: ./runs/smoke-20261213T183500874244Z
+> v4.py R2 smoke_R2
+R2 {'case': 'R2', 'B': 2, 'events': 4, 'intervals': 5, 'local': 4, 'exact': 0, 'groebner_verified': 5, 'groebner_unresolved': 0, 'build_s': 0.044306566000159364, 'atlas_s': 0.032912556000155746, 'groebner_samples_s': 0.04715459999988525}
+> v4.py forced forced
+R1 {'case': 'R1', 'B': 1, 'events': 2, 'intervals': 3, 'local': 0, 'exact': 2, 'groebner_verified': 3, 'groebner_unresolved': 0, 'build_s': 0.029161492999719485, 'atlas_s': 0.0017979859999286418, 'groebner_samples_s': 0.01800876099969173}
+R2 {'case': 'R2', 'B': 2, 'events': 4, 'intervals': 5, 'local': 0, 'exact': 4, 'groebner_verified': 5, 'groebner_unresolved': 0, 'build_s': 0.0199923459999809, 'atlas_s': 0.006709734000196477, 'groebner_samples_s': 0.047148581000328704}
+R3 {'case': 'R3', 'B': 4, 'events': 8, 'intervals': 9, 'local': 0, 'exact': 8, 'groebner_verified': 9, 'groebner_unresolved': 0, 'build_s': 0.05368131000022913, 'atlas_s': 0.08967215500024395, 'groebner_samples_s': 0.13775189699981638}
+P22 {'case': 'P22', 'B': 4, 'events': 4, 'intervals': 5, 'local': 0, 'exact': 4, 'groebner_verified': 5, 'groebner_unresolved': 0, 'build_s': 0.02059114999974554, 'atlas_s': 0.020814824000353838, 'groebner_samples_s': 0.05090741599997273}
+FHN {'case': 'FHN', 'B': 3, 'events': 4, 'intervals': 5, 'local': 0, 'exact': 4, 'groebner_verified': 5, 'groebner_unresolved': 0, 'build_s': 0.007047867999972368, 'atlas_s': 0.006443125000259897, 'groebner_samples_s': 0.028197732000080578}
+> audit_v4.py
+48 transformed fold and 48 boundary identities
+[{'case': 'persistent_nilpotent', 'intervals': 2, 'events': 1, 'fallback': 1, 'match': True}, {'case': 'persistent_axis', 'intervals': 2, 'events': 1, 'fallback': 1, 'match': True}, {'case': 'simultaneous_fold', 'intervals': 2, 'events': 1, 'fallback': 1, 'match': True}, {'case': 'tangent_irrational', 'intervals': 3, 'events': 2, 'fallback': 2, 'match': True}, {'case': 'simultaneous_boundary', 'intervals': 2, 'events': 1, 'fallback': 1, 'match': True}, {'case': 'isolated_tangent', 'intervals': 2, 'events': 1, 'fallback': 1, 'match': True}]
+22 forced fallback event values matched archived certificates
+Completed smoke: ./runs/smoke-20261213T183500874244Z

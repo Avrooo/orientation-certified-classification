@@ -1,0 +1,50 @@
+case,kind,parameter,real,admissible
+R1,interval,0,1,1
+R1,interval,2,1,0
+R1,interval,5,1,0
+R1,event,"(7523/5671, 4383/3304)",1,0
+R1,event,"(165/52, 165/52)",1,0
+R2,interval,0,2,2
+R2,interval,3/2,2,1
+R2,interval,2,2,0
+R2,interval,3,0,0
+R2,interval,14,2,0
+R2,event,"(4007/3239, 4127/3336)",2,1
+R2,event,"(9158/5199, 12415/7048)",2,0
+R2,event,"(8108/2715, 14463/4843)",1,0
+R2,event,"(54451/4479, 67386/5543)",1,0
+R3,interval,0,4,4
+R3,interval,3/2,4,3
+R3,interval,2,4,2
+R3,interval,9/4,4,1
+R3,interval,3,4,0
+R3,interval,7/2,2,0
+R3,interval,4,2,0
+R3,interval,6,2,0
+R3,interval,30,4,0
+R3,event,"(102131/93620, 102119/93609)",4,3
+R3,event,"(49873/29188, 2657/1555)",4,2
+R3,event,"(13721/6303, 5070/2329)",4,1
+R3,event,"(7685/3357, 13518/5905)",4,0
+R3,event,"(21169/6456, 18254/5567)",3,0
+R3,event,"(18334/4931, 20695/5566)",2,0
+R3,event,"(1048720/185159, 2039/360)",2,0
+R3,event,"(137303/4781, 124552/4337)",3,0
+P22,interval,-2,4,0
+P22,interval,0,2,0
+P22,interval,3/2,2,0
+P22,interval,2,2,1
+P22,interval,4,4,1
+P22,event,"(-1294/4225, -1211/3954)",3,0
+P22,event,"(5486/3903, 4429/3151)",2,0
+P22,event,"(8036/4695, 10867/6349)",2,0
+P22,event,"(9119/3954, 9744/4225)",3,1
+FHN,interval,-1,1,0
+FHN,interval,1/4,3,2
+FHN,interval,1/2,3,1
+FHN,interval,2399/4096,3,1
+FHN,interval,2,1,1
+FHN,event,"(817/7148, 271/2371)",2,1
+FHN,event,"(7/20, 7/20)",3,1
+FHN,event,"(1757/3000, 1757/3000)",3,1
+FHN,event,"(2081/3553, 3482/5945)",2,1

@@ -1,0 +1,3 @@
+case,intervals_verified,boundary_verified,audit_method
+R1,3,2,independent exact resultant + exact weighted algebraic signatures
+R2,5,4,independent exact resultant + exact weighted algebraic signatures
