@@ -1,0 +1,3 @@
+m=1: 300 random slabs, 173 with nonzero degree, 0 disagreements, 3 skipped (assumption not verified)
+m=2: 300 random slabs, 192 with nonzero degree, 0 disagreements, 28 skipped (assumption not verified)
+m=3: 60 random slabs, 47 with nonzero degree, 0 disagreements, 23 skipped (assumption not verified)
